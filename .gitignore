@@ -1,0 +1,17 @@
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example
+*.local
+playwright-report
+test-results
+.DS_Store
+supabase/.branches
+supabase/.temp
+backups/
+*.dump
+*.sql.gz
+*.gpg
+legacy/

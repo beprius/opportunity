@@ -24,7 +24,8 @@
 | Q-01 | Agrupació de participants als resultats (D-02/D-03) | **A**: codi + data de naixement exacta per defecte; l'algorisme original continua sent seleccionable |
 | Q-06 | Normalitzar `nonbinary`/`non_binary` | **A**: un sol valor, `nonbinary` (migració `20260201000100_normalize_gender.sql`) |
 | Q-07 | Alternativa d'identificació en lloc de la data de naixement completa | **A**: es manté la data de naixement completa |
-| Q-08 | Idiomes d'interfície | **A**: els 10 idiomes, amb traducció automàtica de tots els textos d'interfície i dels textos originals **no científics** que faltaven, sense revisió. Els textos dels instruments científics no s'han traduït automàticament |
+| Q-08 | Idiomes d'interfície | **A**: els 10 idiomes, amb traducció automàtica de tots els textos d'interfície i dels textos originals que faltaven, sense revisió (per als textos científics, vegeu Q-12) |
+| Q-12 | Traducció dels textos científics dels qüestionaris que faltaven | **Traducció automàtica sense validació de l'equip de recerca**: 142 textos en català (el qüestionari en català ja s'ofereix als participants) i `ges_observations` en it, pt, hr, pl, ru i ar. Basada en l'adaptació castellana de l'equip |
 | Q-10 | MFA obligatòria per a supervisors | **A**: sí, configurable a Administració → Configuració sense tocar codi |
 | Q-11 | Migració de dades reals 1.x | **No**, de moment. Es tornarà a plantejar més endavant |
 

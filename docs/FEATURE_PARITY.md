@@ -56,7 +56,7 @@ nivell de xarxa). Encara cal la **prova d'acceptació** sobre el projecte Supaba
 | Gràfiques PRE/POST | Pendent de validació científica | Fórmules literals (D-01); agrupació seleccionable (D-02/D-03) |
 | Informe PDF | Modificada amb justificació | Mateixes dades i gràfiques; maquetació A4 estructurada. Àrab i rus amb text en anglès (tipus de lletra) |
 | Editor de traduccions | Verificada | Desa a BD; historial; confirmació per a textos científics |
-| 10 idiomes d'interfície | Modificada amb justificació | L'original només en mostrava part; textos nous traduïts als 10 idiomes (automàticament excepte en/ca/es) i textos originals no científics que faltaven completats automàticament; els instruments científics no s'han traduït (vegeu DECISIONS Q-08 i I18N_REPORT) |
+| 10 idiomes d'interfície | Modificada amb justificació | L'original només en mostrava part; textos nous traduïts als 10 idiomes (automàticament excepte en/ca/es) i textos originals que faltaven completats automàticament, inclosos els ítems del qüestionari en català, no validats (vegeu DECISIONS Q-08/Q-12 i I18N_REPORT) |
 | Administració d'usuaris (editar, rol, confirmar, reenviar, restablir, desactivar, esborrar) | Implementada | Edge Function `admin-users` |
 | Canvi de propietari d'activitat | Implementada | |
 | Tauler d'estadístiques | Implementada | |

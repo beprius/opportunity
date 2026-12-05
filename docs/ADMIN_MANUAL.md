@@ -34,6 +34,8 @@ Registre de canvis (qui, quan, què). Filtrable i paginat. Només lectura.
 - Desar / restaurar per fila; pestanya *Historial*.
 - Els textos d'ítems d'instruments són **científics**: canviar-los requereix confirmació i hauria de comptar amb
   validació de l'equip científic (traducció validada).
+- Els textos científics en català (i `ges_observations` en it, pt, hr, pl, ru i ar) són traduccions automàtiques no
+  validades (decisió Q-12). Si l'equip en valida una versió, es pot entrar aquí sense tornar a desplegar.
 
 ## 7. Nous supervisors
 Feu que la persona es registri i confirmi el correu; després canvieu-ne el rol a *supervisor* a *Usuaris*.

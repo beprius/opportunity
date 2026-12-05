@@ -22,10 +22,9 @@ test.describe('public questionnaire', () => {
     await mockSupabase(page, state);
     await page.goto(`#/q/${TOKEN}`);
     await expect(page.getByTestId('q-language')).toBeVisible();
-    // Catalan has no questionnaire items → never offered; the 9 original languages are.
+    // All 10 languages have the complete instrument content (Catalan items added by decision Q-12).
     const options = await page.getByTestId('q-language').locator('option').allTextContents();
-    expect(options).not.toContain('Català');
-    expect(options).toEqual(expect.arrayContaining(['English', 'Español', 'العربية', 'Hrvatski']));
+    expect(options).toEqual(expect.arrayContaining(['English', 'Català', 'Español', 'Français', 'Italiano', 'Português', 'Hrvatski', 'Polski', 'Русский', 'العربية']));
 
     await identify(page);
     // personal information

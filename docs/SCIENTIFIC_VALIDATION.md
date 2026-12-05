@@ -20,7 +20,9 @@
 | Dificultat | 1 | 0..4 | — | — |
 
 Els textos dels ítems (claus `CATCH_n`, `YOUNG_CATCH_n`, `…_games`, etc.) es conserven **literalment** dels fitxers de
-traducció originals. Les definicions estan versionades a `questionnaire_versions` (`CATCH@1.0.0`, `NATGEN@1.0.0`,
+traducció originals. Excepció: el català no tenia ítems a l'original; s'han traduït automàticament a partir de
+l'adaptació castellana, **sense validació de l'equip de recerca** (decisió Q-12; fitxer
+`src/i18n/locales/supplement/ca.json`). Les dades recollides en català s'han d'interpretar tenint-ho present. Les definicions estan versionades a `questionnaire_versions` (`CATCH@1.0.0`, `NATGEN@1.0.0`,
 `GES@1.0.0`) i cada resposta desa `questionnaire_version` i `item_variant`.
 
 ## 2. Identificació del participant i variant d'ítems

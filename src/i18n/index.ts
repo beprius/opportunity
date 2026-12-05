@@ -7,8 +7,9 @@ import { DEFAULT_LANG, LANG_CODES, dirOf, isLang, type LangCode } from './langua
 /**
  * Translation layers (lowest → highest priority):
  *   1. app UI strings added by OPPORTUNITY 2.0 (`app.*`, src/i18n/locales/app/<lang>.json)
- *   2. supplementary translations of NON-scientific original keys that OPPORTUNITY 1.x lacked in a language
- *      (src/i18n/locales/supplement/<lang>.json; machine translations, never questionnaire items)
+ *   2. supplementary translations of original keys that OPPORTUNITY 1.x lacked in a language
+ *      (src/i18n/locales/supplement/<lang>.json; machine translations not validated by the research team, including
+ *      the Catalan questionnaire items — decisions Q-08 and Q-12, docs/DECISIONS.md)
  *   3. original texts of OPPORTUNITY 1.x (src/i18n/locales/original/<lang>.json, verbatim, versioned, never edited)
  *   4. overrides edited by supervisors in /translations (database table translation_overrides)
  * Missing keys fall back to English, except questionnaire items (see questionnaireKeys.ts).

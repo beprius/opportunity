@@ -4,7 +4,6 @@ import { describe, expect, it } from 'vitest';
 import en from './locales/app/en.json';
 import enOriginal from './locales/original/en.json';
 import { flatten } from './index';
-import { isScientificKey } from '../features/translations/TranslationsPage';
 
 const LOCALES = join(__dirname, 'locales');
 const readJson = (p: string): Record<string, unknown> => JSON.parse(readFileSync(p, 'utf8')) as Record<string, unknown>;
@@ -84,12 +83,14 @@ describe('application UI strings', () => {
     }
   });
 
-  it('supplement files hold only non-scientific keys that exist in the English original', () => {
+  it('supplement files only fill texts that exist in English and are missing in that language\'s original file', () => {
     for (const lang of SUPPLEMENT_LANGS) {
       const sup = readJson(join(LOCALES, 'supplement', `${lang}.json`));
+      const orig = readJson(join(LOCALES, 'original', `${lang}.json`));
       for (const [k, v] of Object.entries(sup)) {
-        expect({ lang, k, known: k in enOriginal, scientific: isScientificKey(k), string: typeof v === 'string' && v.trim() !== '' })
-          .toEqual({ lang, k, known: true, scientific: false, string: true });
+        const inOriginal = typeof orig[k] === 'string' && (orig[k] as string).trim() !== '';
+        expect({ lang, k, known: k in enOriginal, inOriginal, string: typeof v === 'string' && v.trim() !== '' })
+          .toEqual({ lang, k, known: true, inOriginal: false, string: true });
       }
     }
   });
