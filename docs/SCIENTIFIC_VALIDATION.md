@@ -136,20 +136,21 @@ mostra un avís "pendent de validació científica". *Decisió Q-03*: unificar o
   originals.
 
 ## 9. Altres observacions
-- **Gènere:** el qüestionari desa `nonbinary` i el modal d'edició `non_binary`; tots dos valors s'accepten i es
-  conserven tal qual (*decisió Q-06*: normalitzar o no).
+- **Gènere:** l'original desava `nonbinary` des del qüestionari i `non_binary` des del modal d'edició. *Decisió Q-06
+  (A)*: s'unifica en `nonbinary`; la migració `20260201000100_normalize_gender.sql` converteix els valors existents i
+  la base de dades rebutja `non_binary`.
 - `genders.js` del backend (`M`/`F`) no s'usava.
 
 ## 10. Taula de decisions pendents
 
 | Id | Decisió | Opció implementada ara |
 |---|---|---|
-| Q-01 | Estratègia d'agrupació oficial (D-02/D-03) | `participant` per defecte; `legacy-results` seleccionable |
+| Q-01 | Estratègia d'agrupació oficial (D-02/D-03) | **Decidida (A)**: `participant` per defecte; `legacy-results` seleccionable |
 | Q-02 | Inversió NATGEN (D-01) | Reproducció literal de les dues fórmules |
 | Q-03 | Regles PRE/POST i llindar 80 % (D-04) | Reproducció literal per pantalla |
 | Q-04 | Format d'exportació per defecte (D-05) | `legacy` |
 | Q-05 | Zona horària de les dates de naixement 1.x (D-07) | Cap: cal decidir-la abans de qualsevol migració de dades |
-| Q-06 | Normalització `nonbinary` / `non_binary` | Sense normalitzar |
+| Q-06 | Normalització `nonbinary` / `non_binary` | **Decidida (A)**: `nonbinary` |
 
 Quan es prengui una decisió: actualitzar la funció de `src/core/science`, afegir-hi una prova amb l'exemple
 d'aquest document, publicar una nova versió d'instrument si escau i canviar l'estat a FEATURE_PARITY.

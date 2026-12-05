@@ -7,12 +7,15 @@ import { DEFAULT_LANG, LANG_CODES, dirOf, isLang, type LangCode } from './langua
 /**
  * Translation layers (lowest → highest priority):
  *   1. app UI strings added by OPPORTUNITY 2.0 (`app.*`, src/i18n/locales/app/<lang>.json)
- *   2. original texts of OPPORTUNITY 1.x (src/i18n/locales/original/<lang>.json, verbatim, versioned, never edited)
- *   3. overrides edited by supervisors in /translations (database table translation_overrides)
+ *   2. supplementary translations of NON-scientific original keys that OPPORTUNITY 1.x lacked in a language
+ *      (src/i18n/locales/supplement/<lang>.json; machine translations, never questionnaire items)
+ *   3. original texts of OPPORTUNITY 1.x (src/i18n/locales/original/<lang>.json, verbatim, versioned, never edited)
+ *   4. overrides edited by supervisors in /translations (database table translation_overrides)
  * Missing keys fall back to English, except questionnaire items (see questionnaireKeys.ts).
  */
 const originalLoaders = import.meta.glob<{ default: Record<string, string> }>('./locales/original/*.json');
 const appLoaders = import.meta.glob<{ default: Record<string, unknown> }>('./locales/app/*.json');
+const supplementLoaders = import.meta.glob<{ default: Record<string, string> }>('./locales/supplement/*.json');
 
 export const STORAGE_KEY = 'language';
 const loaded = new Set<string>([DEFAULT_LANG]);
@@ -28,10 +31,11 @@ export function flatten(obj: Record<string, unknown>, prefix = '', out: Record<s
   return out;
 }
 
-function storeBundle(lang: string, app: Record<string, unknown>, original: Record<string, string>) {
+function storeBundle(lang: string, app: Record<string, unknown>, original: Record<string, string>, supplement: Record<string, string> = {}) {
   i18n.addResourceBundle(lang, 'translation', { app }, true, true);
+  i18n.addResourceBundle(lang, 'translation', supplement, true, true);
   i18n.addResourceBundle(lang, 'translation', original, true, true);
-  pristine[lang] = { ...flatten({ app }), ...original };
+  pristine[lang] = { ...flatten({ app }), ...supplement, ...original };
 }
 
 export function initialLanguage(): LangCode {
@@ -45,11 +49,14 @@ export function initialLanguage(): LangCode {
 
 export async function ensureLanguage(lang: string): Promise<void> {
   if (loaded.has(lang) || !isLang(lang)) return;
-  const [orig, app] = await Promise.all([
+  const [orig, app, sup] = await Promise.all([
     originalLoaders[`./locales/original/${lang}.json`]?.(),
     appLoaders[`./locales/app/${lang}.json`]?.(),
+    supplementLoaders[`./locales/supplement/${lang}.json`]?.(),
   ]);
-  storeBundle(lang, app?.default ?? {}, orig?.default ?? {});
+  // Original texts win over supplementary ones; empty original strings do not hide a supplement.
+  const original = Object.fromEntries(Object.entries(orig?.default ?? {}).filter(([, v]) => typeof v === 'string' && v.trim() !== ''));
+  storeBundle(lang, app?.default ?? {}, original, sup?.default ?? {});
   applyOverrides(lang);
   loaded.add(lang);
 }

@@ -43,6 +43,17 @@ describe('researcher (role user) isolation', () => {
     const other = await admin(async (c) => (await c.query(`select id from responses where activity_id=$1 limit 1`, [ACT.league])).rows[0].id);
     await expect(asActor(researcher, (c) => c.query(`select update_response($1, '{"difficulty": 0}')`, [other]))).rejects.toThrow(/not_found/);
   });
+  it('gender is normalised to "nonbinary" (decision Q-06)', async () => {
+    const own = await admin(async (c) => (await c.query(`select id from responses where activity_id=$1 limit 1`, [ACT.games])).rows[0].id);
+    await expect(asActor(researcher, (c) => c.query(`select update_response($1, '{"gender": "non_binary"}')`, [own]))).rejects.toThrow(/responses_gender_check|invalid/);
+    const r = await asActor(researcher, async (c) => {
+      await c.query(`select update_response($1, '{"gender": "nonbinary"}')`, [own]);
+      return (await c.query(`select gender from responses where id = $1`, [own])).rows[0].gender;
+    });
+    expect(r).toBe('nonbinary');
+    const legacy = await admin(async (c) => (await c.query(`select count(*)::int n from responses where gender = 'non_binary'`)).rows[0].n);
+    expect(legacy).toBe(0);
+  });
   it('cannot escalate privileges through the profile', async () => {
     await expect(asActor(researcher, (c) => c.query(`update profiles set role = 'supervisor' where id = $1`, [USERS.researcher]))).rejects.toThrow(/permission denied/);
     await expect(asActor(researcher, (c) => c.query(`update profiles set is_active = true where id = $1`, [USERS.researcher]))).rejects.toThrow(/permission denied/);

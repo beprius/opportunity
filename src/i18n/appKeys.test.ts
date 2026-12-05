@@ -2,10 +2,15 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import en from './locales/app/en.json';
-import ca from './locales/app/ca.json';
-import es from './locales/app/es.json';
 import enOriginal from './locales/original/en.json';
 import { flatten } from './index';
+import { isScientificKey } from '../features/translations/TranslationsPage';
+
+const LOCALES = join(__dirname, 'locales');
+const readJson = (p: string): Record<string, unknown> => JSON.parse(readFileSync(p, 'utf8')) as Record<string, unknown>;
+const langsIn = (dir: string) => readdirSync(join(LOCALES, dir)).filter((f) => f.endsWith('.json')).map((f) => f.replace('.json', ''));
+const APP_LANGS = langsIn('app').filter((l) => l !== 'en');
+const SUPPLEMENT_LANGS = langsIn('supplement');
 
 const SRC = join(__dirname, '..');
 const files = (dir: string): string[] => readdirSync(dir).flatMap((f) => {
@@ -55,17 +60,37 @@ describe('application UI strings', () => {
     expect(missing).toEqual([]);
   });
 
-  it('Catalan and Spanish have exactly the same keys as English', () => {
-    const keys = (o: Record<string, unknown>) => Object.keys(flatten({ app: o })).sort();
-    expect(keys(ca)).toEqual(keys(en));
-    expect(keys(es)).toEqual(keys(en));
+  it('every language has all English keys, with the plural forms that language needs', () => {
+    const enBase = Object.keys(flatEn);
+    const families = new Set(enBase.filter((k) => /_(one|other)$/.test(k)).map(base));
+    for (const lang of APP_LANGS) {
+      const cats = new Intl.PluralRules(lang).resolvedOptions().pluralCategories;
+      const expected = [...new Set(enBase.map(base))].flatMap((k) => (families.has(k) ? cats.map((c) => `${k}_${c}`) : [k])).sort();
+      const actual = Object.keys(flatten({ app: readJson(join(LOCALES, 'app', `${lang}.json`)) })).sort();
+      expect({ lang, keys: actual }).toEqual({ lang, keys: expected });
+    }
   });
 
-  it('interpolation placeholders are preserved in translations', () => {
-    const ph = (s: string) => (s.match(/\{\{\w+\}\}/g) ?? []).sort().join(',');
-    for (const [code, dict] of Object.entries({ ca, es })) {
-      const flat = flatten({ app: dict });
-      for (const [k, v] of Object.entries(flatEn)) expect({ code, k, ph: ph(flat[k] ?? '') }).toEqual({ code, k, ph: ph(v) });
+  it('interpolation placeholders and markup are preserved in translations', () => {
+    const ph = (s: string) => (s.match(/\{\{\w+\}\}|<\/?link>/g) ?? []).sort().join(',');
+    for (const lang of APP_LANGS) {
+      const flat = flatten({ app: readJson(join(LOCALES, 'app', `${lang}.json`)) });
+      for (const [k, v] of Object.entries(flatEn)) {
+        const variants = Object.keys(flat).filter((fk) => base(fk) === base(k));
+        // Plural forms such as "one" may legitimately omit {{count}} ("Activity deleted.").
+        const required = ph(v).split(',').filter((p) => p && !(p === '{{count}}' && base(k) !== k));
+        for (const fk of variants) for (const p of required) expect({ lang, fk, has: (flat[fk] ?? '').includes(p) }).toEqual({ lang, fk, has: true });
+      }
+    }
+  });
+
+  it('supplement files hold only non-scientific keys that exist in the English original', () => {
+    for (const lang of SUPPLEMENT_LANGS) {
+      const sup = readJson(join(LOCALES, 'supplement', `${lang}.json`));
+      for (const [k, v] of Object.entries(sup)) {
+        expect({ lang, k, known: k in enOriginal, scientific: isScientificKey(k), string: typeof v === 'string' && v.trim() !== '' })
+          .toEqual({ lang, k, known: true, scientific: false, string: true });
+      }
     }
   });
 });

@@ -1,0 +1,199 @@
+{
+  "common": {
+    "loading": "Učitavanje…", "close": "Zatvori", "confirm": "Potvrdi", "delete": "Izbriši", "deleteWord": "IZBRIŠI", "edit": "Uredi",
+    "actions": "Radnje", "saved": "Promjene su spremljene", "interfaceLanguage": "Jezik sučelja", "progress": "Napredak",
+    "skipToContent": "Prijeđi na glavni sadržaj", "typeToConfirm": "Upišite {{text}} za potvrdu"
+  },
+  "nav": {
+    "main": "Glavna navigacija", "footer": "Podnožje", "dashboard": "Moja nadzorna ploča", "logout": "Odjava", "openMenu": "Otvori izbornik",
+    "administration": "Administracija", "admin": "Administratorska ploča", "translations": "Prijevodi"
+  },
+  "roles": { "user": "Istraživač/ica", "supervisor": "Nadzornik/ca" },
+  "errors": {
+    "title": "Došlo je do pogreške",
+    "invalid_link": "Ova poveznica na upitnik nije valjana ili više nije aktivna.",
+    "invalid_payload": "Neki podaci nisu valjani. Provjerite obrazac.",
+    "rate_limited": "Previše pokušaja u kratkom vremenu. Pričekajte minutu i pokušajte ponovno.",
+    "not_found": "Traženi element ne postoji ili mu nemate pristup.",
+    "forbidden": "Nemate dopuštenje za ovu radnju.",
+    "scientific_key_requires_confirmation": "Ovaj tekst pripada znanstvenom instrumentu i zahtijeva izričitu potvrdu.",
+    "network": "Problem s vezom. Provjerite internetsku vezu i pokušajte ponovno.",
+    "invalid_credentials": "Pogrešna e-adresa ili lozinka.",
+    "email_not_confirmed": "Prije prijave morate potvrditi svoju e-adresu.",
+    "email_taken": "Ova e-adresa već je registrirana.",
+    "weak_password": "Lozinka je preslaba.",
+    "account_disabled": "Ovaj je račun deaktiviran. Obratite se nadzorniku.",
+    "last_supervisor": "Uvijek mora postojati barem jedan aktivni nadzornik.",
+    "science_config_locked": "Znanstvena konfiguracija ne može se mijenjati nakon što aktivnost ima odgovore.",
+    "user_has_activities": "Korisnik još ima aktivnosti.",
+    "unknown": "Neočekivana pogreška. Pokušajte ponovno."
+  },
+  "validation": {
+    "passwordMin": "Najmanje {{min}} znakova.", "passwordMax": "Najviše 72 znaka.", "tooLong": "Tekst je predug.",
+    "min1": "Najmanja vrijednost je 1.", "max100": "Najveća vrijednost je 100.", "birthDate": "Neispravan datum rođenja."
+  },
+  "auth": {
+    "forgotPassword": "Zaboravili ste lozinku?", "forgotIntro": "Unesite svoju e-adresu i poslat ćemo vam poveznicu za odabir nove lozinke.",
+    "sendResetLink": "Pošalji poveznicu", "resetSent": "Ako za ovu adresu postoji račun, primit ćete e-poruku s poveznicom za ponovno postavljanje lozinke.",
+    "chooseNewPassword": "Odaberite novu lozinku", "passwordChanged": "Vaša je lozinka promijenjena.",
+    "resendConfirmation": "Ponovno pošalji e-poruku za potvrdu", "confirmationResent": "Ako adresa čeka potvrdu, poslana je nova e-poruka.",
+    "checkSpam": "Ako e-poruku ne primite u nekoliko minuta, provjerite mapu neželjene pošte.",
+    "acceptTerms": "Prihvaćam <link>uvjete i odredbe</link>",
+    "legacyValidationTitle": "Stara poveznica za potvrdu",
+    "legacyValidationBody": "Ova poveznica za potvrdu potječe iz prethodne verzije aplikacije OPPORTUNITY i više nije valjana. Prijavite se ili se ponovno registrirajte; ako nemate pristup, upotrijebite „Zaboravili ste lozinku?”.",
+    "linkInvalidTitle": "Nevaljana ili istekla poveznica", "linkInvalidBody": "Poveznica nije valjana ili je istekla. Zatražite novu.",
+    "emailChanged": "Vaša je e-adresa ažurirana.",
+    "disabledTitle": "Račun deaktiviran", "disabledBody": "Vaš je račun deaktivirao nadzornik.",
+    "forbiddenTitle": "Ograničeno područje", "forbiddenBody": "Ovaj je odjeljak dostupan samo nadzornicima."
+  },
+  "mfa": {
+    "title": "Provjera u dva koraka", "requiredForSupervisors": "Nadzornici moraju upotrebljavati provjeru u dva koraka (aplikaciju za autentifikaciju) za pristup administratorskim funkcijama.",
+    "optional": "Preporučeno: štiti vaš račun kodom iz aplikacije za autentifikaciju.",
+    "enrollIntro": "Instalirajte aplikaciju za autentifikaciju (npr. Aegis, FreeOTP, Google Authenticator, Microsoft Authenticator) na svoj telefon.",
+    "enrollStart": "Postavi provjeru u dva koraka", "scan": "Skenirajte ovaj QR kod aplikacijom za autentifikaciju i unesite šesteroznamenkasti kod koji prikazuje.",
+    "qrAlt": "QR kod za postavljanje aplikacije za autentifikaciju", "manualEntry": "Ne možete skenirati? Ručno unesite ovaj ključ",
+    "code": "Šesteroznamenkasti kod", "codeHint": "Otvorite aplikaciju za autentifikaciju da biste vidjeli trenutačni kod.", "verify": "Provjeri", "activate": "Aktiviraj",
+    "enabled": "Provjera u dva koraka je aktivirana.", "removeTitle": "Ukloniti autentifikator?", "removeBody": "Više se neće tražiti kod. Nadzornici će izgubiti pristup administraciji dok ne postave novi autentifikator."
+  },
+  "home": {
+    "f1Title": "Planirajte intervenciju", "f1Body": "Registrirajte aktivnost, skupinu i instrumente (CATCH, NATGEN, GES) koje želite primijeniti.",
+    "f2Title": "Prikupite anonimne odgovore", "f2Body": "Sudionici odgovaraju putem QR koda ili poveznice, bez izrade računa, na svojem jeziku.",
+    "f3Title": "Analizirajte rezultate", "f3Body": "Usporedite PRE i POST, izvezite podatke u Excel/CSV i preuzmite PDF izvješće."
+  },
+  "notFound": { "title": "Stranica nije pronađena", "body": "Adresa je možda pogrešna ili je stranica premještena." },
+  "welcome": { "title": "Dobro došli, {{name}}", "subtitle": "Vaše aktivnosti i njihovi upitnici.", "participants": "Sudionici" },
+  "activity": {
+    "status": { "upcoming": "Nadolazeća", "active": "U tijeku", "finished": "Završena" },
+    "statusLabel": "Status", "mine": "Moje aktivnosti", "all": "Sve aktivnosti",
+    "allNeedsMfa": "Potvrdite drugi faktor da biste vidjeli aktivnosti svih korisnika.",
+    "none": "Još nema aktivnosti", "noneHelp": "Izradite prvu aktivnost da biste dobili poveznice na upitnike.",
+    "created": "Aktivnost je izrađena.", "details": "Podaci o aktivnosti", "editTitle": "Uredi aktivnost", "legacyId": "ID u OPPORTUNITY 1.x",
+    "endBeforeStart": "Datum završetka ne može biti prije datuma početka.",
+    "scienceLocked": "Ova aktivnost već ima odgovore: predmeti istraživanja, vrsta, kontekst i sesije više se ne mogu mijenjati (to može samo nadzornik).",
+    "secondLinkInfo": "Ova konfiguracija stvara dvije poveznice: glavni upitnik i drugu poveznicu samo za GES (ispunjava se na svakoj sesiji).",
+    "deleteTitle": "Izbrisati aktivnost?",
+    "deleteBody": "Aktivnost „{{name}}” i njezini odgovori ({{responses}}) trajno će se izbrisati. To se ne može poništiti.",
+    "deleteManyTitle_one": "Izbrisati {{count}} aktivnost?", "deleteManyTitle_few": "Izbrisati {{count}} aktivnosti?", "deleteManyTitle_other": "Izbrisati {{count}} aktivnosti?",
+    "deleteManyBody_one": "Odabrana aktivnost i njezini odgovori ({{responses}}) trajno će se izbrisati.",
+    "deleteManyBody_few": "{{count}} odabrane aktivnosti i njihovi odgovori ({{responses}}) trajno će se izbrisati.",
+    "deleteManyBody_other": "{{count}} odabranih aktivnosti i njihovi odgovori ({{responses}}) trajno će se izbrisati.",
+    "deleted_one": "Aktivnost je izbrisana.", "deleted_few": "Izbrisane su {{count}} aktivnosti.", "deleted_other": "Izbrisano je {{count}} aktivnosti."
+  },
+  "links": {
+    "main": "Glavni upitnik", "ges": "Druga poveznica (GES)", "active": "Aktivna", "revoked": "Deaktivirana",
+    "oneLinkHelp": "Podijelite ovu poveznicu ili QR kod sa sudionicima. Ne sadrži osobne podatke.",
+    "twoLinksHelp": "Upotrijebite glavnu poveznicu za CATCH/NATGEN, a poveznicu GES na svakoj sesiji. Poveznice ne sadrže osobne podatke.",
+    "copy": "Kopiraj poveznicu", "copied": "Poveznica je kopirana.", "copyFailed": "Poveznicu nije moguće kopirati.", "open": "Otvori", "enlarge": "Povećaj",
+    "print": "Ispiši", "qrAlt": "QR kod za {{title}}", "created": "Izrađeno {{date}}", "none": "Nema poveznica.",
+    "revoke": "Deaktiviraj", "reactivate": "Aktiviraj", "revokeTitle": "Deaktivirati poveznicu?",
+    "revokeBody": "Sudionici više neće moći odgovarati putem ove poveznice ili QR koda dok se ponovno ne aktivira.",
+    "regenerate": "Nova poveznica", "regenerateTitle": "Stvoriti novu poveznicu?",
+    "regenerateBody": "Trenutačna poveznica i njezini QR kodovi (ispisani ili podijeljeni) prestat će raditi i stvorit će se nova.",
+    "regenerated": "Nova poveznica je stvorena."
+  },
+  "responses": {
+    "code": "Kod", "status": "Status", "submitted": "Poslano", "pairing": "Uparivanje PRE/POST", "filter": "Filtar",
+    "filterAll": "Svi", "filterValid": "Valjani", "filterDiscarded": "Odbačeni", "filterUnpaired": "Bez para",
+    "rulesNote": "Oznake PRE/POST i sesija slijede pravila izvorne aplikacije (čeka se znanstvena validacija).",
+    "editTitle": "Uredi odgovor", "editWarning": "Promjene znanstvenih podataka bilježe se u revizijskom zapisniku s prethodnim i novim vrijednostima.",
+    "deleteOneTitle": "Izbrisati odgovor?", "deleteOneBody": "Odgovor koda {{code}} poslan {{date}} trajno će se izbrisati.",
+    "deleteManyTitle_one": "Izbrisati {{count}} odgovor?", "deleteManyTitle_few": "Izbrisati {{count}} odgovora?", "deleteManyTitle_other": "Izbrisati {{count}} odgovora?",
+    "deleteManyBody_one": "Odabrani odgovor trajno će se izbrisati.", "deleteManyBody_few": "{{count}} odabrana odgovora trajno će se izbrisati.", "deleteManyBody_other": "{{count}} odabranih odgovora trajno će se izbrisati.",
+    "deleteAllBody": "Svi odgovori ove aktivnosti ({{count}}) trajno će se izbrisati. To se ne može poništiti.",
+    "deleteSelected": "Izbriši odabrano", "deleted_one": "Odgovor je izbrisan.", "deleted_few": "Izbrisana su {{count}} odgovora.", "deleted_other": "Izbrisano je {{count}} odgovora."
+  },
+  "export": {
+    "count_one": "Odabrana je {{count}} aktivnost.", "count_few": "Odabrane su {{count}} aktivnosti.", "count_other": "Odabrano je {{count}} aktivnosti.",
+    "format": "Format", "layout": "Stupci", "legacy": "Izvorni (OPPORTUNITY 1.x)",
+    "legacyHelp": "Isti stupci kao u izvornoj aplikaciji (neke stupce slanja/težine dijele GES, CATCH i NATGEN).",
+    "unambiguous": "Jednoznačni", "unambiguousHelp": "Isti podaci, ali svaki stupac ima jedinstven naziv (Pre_C_…, Pre_N_…).",
+    "privacy": "Datoteka sadrži pseudonimizirane istraživačke podatke. Pohranite je sigurno i ne dijelite je izvan istraživačkog tima.",
+    "done": "Izvoz je stvoren."
+  },
+  "results": {
+    "pendingTitle": "Čeka se znanstvena validacija",
+    "pendingValidation": "Izračuni reproduciraju izvornu aplikaciju. Neka pravila čekaju validaciju istraživačkog tima (vidi SCIENTIFIC_VALIDATION).",
+    "grouping": "Identifikacija sudionika",
+    "groupingOptions": { "participant": "Kod + puni datum rođenja (preporučeno)", "legacyResults": "Izvorni algoritam (OPPORTUNITY 1.x)" },
+    "groupingHelp": {
+      "participant": "Svaki se sudionik identificira kodom i punim datumom rođenja.",
+      "legacy-results": "Reproducira izvorno grupiranje, koje može spojiti različite sudionike (odstupanje D-02).",
+      "legacy-details": "Reproducira grupiranje izvornog zaslona s pojedinostima."
+    },
+    "participants_one": "{{count}} sudionik", "participants_few": "{{count}} sudionika", "participants_other": "{{count}} sudionika",
+    "postOnly": "Samo POST", "about": "O ovom instrumentu", "generated": "Stvoreno",
+    "empty": "Još nema rezultata", "emptyHelp": "Rezultati se prikazuju kada sudionici ispune upitnike."
+  },
+  "questionnaire": {
+    "stepOf": "Korak {{current}} od {{total}}", "progress": "Napredak upitnika",
+    "answerAll": "Odgovori na sva pitanja označena crvenom bojom.",
+    "invalidLinkTitle": "Upitnik nije dostupan", "invalidLinkBody": "Ova poveznica nije valjana ili više nije aktivna. Zatraži novu poveznicu od osobe odgovorne za aktivnost.",
+    "retrySafe": "Tvoji odgovori nisu izgubljeni: gumb možeš sigurno ponovno pritisnuti.",
+    "privacyNote": "Tvoji su odgovori pseudonimni: samo se tvoj kod i datum rođenja upotrebljavaju za povezivanje tvojih upitnika."
+  },
+  "profile": {
+    "role": "Uloga", "newEmail": "Nova e-adresa", "changeEmail": "Promijeni e-adresu",
+    "emailChangeHelp": "Na novu adresu primit ćete poveznicu za potvrdu.",
+    "emailChangeSent": "Provjerite svoj pretinac kako biste potvrdili novu e-adresu.", "passwordTitle": "Promjena lozinke"
+  },
+  "docs": {
+    "intro": "Instrumenti koje upotrebljava OPPORTUNITY i kako provesti istraživanje.", "howTo": "Kako provesti istraživanje",
+    "step1": "Izradite aktivnost s datumima, skupinom i instrumentima.",
+    "step2": "Prije intervencije (PRE) podijelite poveznicu ili QR kod upitnika sa sudionicima.",
+    "step3": "Provedite intervenciju (sesije, festival ili prvenstvo).",
+    "step4": "Zamolite sudionike da nakon intervencije (POST) ponovno odgovore s istim kodom i datumom rođenja.",
+    "step5": "Pregledajte odgovore, uparivanje PRE/POST i rezultate; po potrebi izvezite podatke.",
+    "bundleVersion": "Verzija upitnika: {{version}}"
+  },
+  "translations": {
+    "intro": "Uredite tekstove svakog jezika. Izvorni tekstovi se čuvaju i mogu se vratiti u bilo kojem trenutku.",
+    "editTab": "Tekstovi", "historyTab": "Povijest", "key": "Ključ", "scientific": "Znanstveni", "edited": "Uređeno", "missing": "Nedostaje",
+    "restore": "Vrati izvornik", "restored": "(izvornik vraćen)",
+    "filterAll": "Svi tekstovi", "filterMissing": "Nedostaju", "filterEdited": "Uređeni", "filterScientific": "Znanstveni instrumenti",
+    "scientificHelp": "Čestica ili ponuđeni odgovor validiranog instrumenta.",
+    "scientificWarning": "Tekstovi označeni kao znanstveni pripadaju validiranim instrumentima: njihova promjena može narušiti usporedivost podataka. Mijenjajte ih samo uz odobrenje istraživačkog tima.",
+    "scientificTitle": "Promijeniti znanstveni tekst?",
+    "scientificBody": "„{{key}}” dio je validiranog instrumenta. Potvrdite da je promjenu odobrio istraživački tim. Bit će zabilježena u povijesti.",
+    "confirmScientific": "Potvrđujem"
+  },
+  "admin": {
+    "intro": "Korisnici, aktivnosti, revizijski zapisnik i postavke.", "dashboard": "Pregled", "users": "Korisnici", "audit": "Revizijski zapisnik", "settings": "Postavke",
+    "pendingUsers": "Čekaju potvrdu", "byInstrument": "Odgovori po instrumentu", "byCountry": "Aktivnosti po zemlji", "recent": "Najnovije aktivnosti",
+    "editUser": "Uredi korisnika", "roleHint": "Nadzornici mogu vidjeti i upravljati svim podacima. Promaknuća se bilježe u revizijskom zapisniku.",
+    "validated": "Potvrđen", "pending": "Na čekanju", "disabled": "Deaktiviran", "createdAt": "Registriran",
+    "confirmEmail": "Označi e-adresu kao potvrđenu", "resendConfirmation": "Ponovno pošalji e-poruku za potvrdu", "sendReset": "Pošalji e-poruku za ponovno postavljanje lozinke",
+    "deactivate": "Deaktiviraj račun", "reactivate": "Aktiviraj račun", "deactivateTitle": "Deaktivirati račun?",
+    "deactivateBody": "{{email}} se neće moći prijaviti dok se račun ponovno ne aktivira. Podaci se čuvaju.",
+    "deleteTitle": "Izbrisati korisnika?", "deleteBody": "Račun {{email}} trajno će se izbrisati.",
+    "deleteHasActivities_one": "Ovaj korisnik ima {{count}} aktivnost.", "deleteHasActivities_few": "Ovaj korisnik ima {{count}} aktivnosti.", "deleteHasActivities_other": "Ovaj korisnik ima {{count}} aktivnosti.",
+    "deleteActivitiesToo": "Izbriši i njegove aktivnosti i odgovore (u suprotnom ih najprije dodijelite drugome).",
+    "userHasActivities": "Korisnik ima aktivnosti: dodijelite ih drugome ili potvrdite njihovo brisanje.",
+    "changeOwner": "Promijeni vlasnika",
+    "actionDone": {
+      "confirm_email": "E-adresa je označena kao potvrđena.", "resend_confirmation": "E-poruka za potvrdu je poslana.", "send_password_reset": "E-poruka za ponovno postavljanje lozinke je poslana.",
+      "deactivate": "Račun je deaktiviran.", "reactivate": "Račun je aktiviran.", "delete": "Korisnik je izbrisan."
+    }
+  },
+  "audit": {
+    "intro": "Zapis radnji nad aktivnostima, odgovorima, korisnicima, poveznicama, prijevodima i postavkama.",
+    "when": "Datum", "action": "Radnja", "entity": "Entitet", "actor": "Izvršitelj", "details": "Pojedinosti", "before": "Prije", "after": "Poslije", "allEntities": "Svi entiteti"
+  },
+  "settings": {
+    "security": "Sigurnost", "requireMfa": "Zahtijevaj provjeru u dva koraka za nadzornike",
+    "legacyLinks": "Prihvaćaj poveznice i QR kodove iz OPPORTUNITY 1.x (…/q/<stari id>)",
+    "rateLink": "Najviše slanja po minuti i poveznici", "rateIp": "Najviše slanja po minuti i uređaju (IP)",
+    "retention": "Čuvanje podataka", "retentionHelp": "Određuje službenik za zaštitu podataka. Ništa se ne briše automatski.",
+    "responseRetention": "Čuvaj aktivnosti (mjeseci nakon datuma završetka)", "auditRetention": "Čuvaj revizijski zapisnik (mjeseci)", "emptyNoLimit": "Prazno = bez ograničenja",
+    "purgeTitle": "Izbriši istekle podatke", "purgeHelp": "Primjenjuje gore navedena razdoblja čuvanja. Najprije izračunajte koliko je zapisa obuhvaćeno.",
+    "purgeDry": "Izračunaj", "purgeRun": "Izbriši istekle podatke",
+    "purgePreview": "Izbrisalo bi se: aktivnosti {{activities}}, odgovori {{responses}}, revizijski zapisi {{audit_logs}}.",
+    "purgeConfirm": "Trajno će se izbrisati: aktivnosti {{activities}}, odgovori {{responses}}, revizijski zapisi {{audit_logs}}.",
+    "purgeDone": "Izbrisano: aktivnosti {{activities}}, odgovori {{responses}}, revizijski zapisi {{audit_logs}}."
+  },
+  "table": {
+    "search": "Pretraži…", "empty": "Nema rezultata.", "selectPage": "Odaberi sve na ovoj stranici", "selectRow": "Odaberi redak",
+    "selected_one": "Odabran {{count}}", "selected_few": "Odabrana {{count}}", "selected_other": "Odabrano {{count}}",
+    "selectAllFiltered": "Odaberi svih {{count}}", "clearSelection": "Poništi odabir",
+    "showing": "{{from}}–{{to}} od {{total}}", "perPage": "Po stranici", "previous": "Prethodna stranica", "next": "Sljedeća stranica"
+  }
+}

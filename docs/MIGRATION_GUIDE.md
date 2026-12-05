@@ -2,7 +2,8 @@
 
 ## A. Migrar dades d'OPPORTUNITY 1.x (NO autoritzat encara)
 **No s'ha migrat ni s'ha de migrar cap dada real fins a l'autorització explícita** del responsable i del DPD.
-Requisits previs: decisions Q-05 (zona horària de les dates) i Q-06 (gènere) de SCIENTIFIC_VALIDATION.
+Requisits previs: autorització explícita per migrar dades reals (Q-11: de moment, no) i decisió Q-05 (zona horària de
+les dates) de SCIENTIFIC_VALIDATION. El gènere `non_binary` de 1.x s'ha de convertir a `nonbinary` (decisió Q-06).
 
 Pla previst:
 1. Exportació de MongoDB (`mongoexport` en JSON) feta pel responsable del servidor original; cap accés des d'aquest

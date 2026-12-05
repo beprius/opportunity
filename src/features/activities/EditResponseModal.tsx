@@ -51,7 +51,7 @@ export function EditResponseModal({ response, onClose }: { response: ResponseRec
     await update.mutateAsync({ id: response.id, patch }).then(onClose).catch(() => undefined);
   };
 
-  const genders = ['male', 'female', 'nonbinary', ...(response.gender === 'non_binary' ? ['non_binary'] : [])];
+  const genders = ['male', 'female', 'nonbinary'];
   const likert = LIKERT_OPTIONS.map((o) => ({ value: o.code, label: `${o.code} – ${t(o.labelKey)}` }));
 
   return (
@@ -70,7 +70,7 @@ export function EditResponseModal({ response, onClose }: { response: ResponseRec
             {LANGUAGES.map((l) => <option key={l.code} value={l.code}>{l.nativeName}</option>)}
           </Select>
           <Select label={t('gender')} value={v.gender} onChange={(e) => set('gender', e.target.value)}>
-            {genders.map((g) => <option key={g} value={g}>{g === 'nonbinary' || g === 'non_binary' ? `${t('non_binary')} (${g})` : t(g)}</option>)}
+            {genders.map((g) => <option key={g} value={g}>{g === 'nonbinary' ? t('non_binary') : t(g)}</option>)}
           </Select>
           <Input label={t('birth_country')} value={v.birthCountry} onChange={(e) => set('birthCountry', e.target.value)} />
           <Input label={t('father_birth_country')} value={v.fatherBirthCountry} onChange={(e) => set('fatherBirthCountry', e.target.value)} />

@@ -13,13 +13,13 @@ Valors que anireu anotant (en un gestor de contrasenyes, **mai** al repositori):
 | Clau anon / publishable | `eyJ…` o `sb_publishable_…` | No (pública) |
 | Clau service_role / secret | — | **Sí: no la copieu enlloc** |
 | Contrasenya de la BD | — | **Sí** |
-| URL pública | `https://<usuari>.github.io/opportunity-2.0/` | No |
+| URL pública | `https://<usuari>.github.io/opportunity/` | No |
 
 ---
 
 ## 1. Repositori GitHub
 
-1. Creeu un repositori nou (p. ex. `opportunity-2.0`) **sense** README.
+1. Creeu un repositori nou (p. ex. `opportunity`) **sense** README.
 2. Pugeu-hi el contingut d'aquest projecte (no hi pugeu mai els repositoris originals ni cap `.env`):
    ```bash
    git init -b main
@@ -28,7 +28,7 @@ Valors que anireu anotant (en un gestor de contrasenyes, **mai** al repositori):
    git add . && git commit -m "OPPORTUNITY 2.0"
    ```
    ```bash
-   git remote add origin https://github.com/<usuari>/opportunity-2.0.git
+   git remote add origin https://github.com/<usuari>/opportunity.git
    ```
    ```bash
    git push -u origin main
@@ -66,8 +66,8 @@ Opció C — **SQL Editor** del panell: executeu, **en ordre**, cada fitxer de `
 ## 4. Autenticació
 
 **Authentication → URL Configuration**
-- *Site URL*: `https://<usuari>.github.io/opportunity-2.0` (**sense** barra final; les plantilles hi afegeixen `/#/…`).
-- *Redirect URLs*: `https://<usuari>.github.io/opportunity-2.0/**` i, per a desenvolupament, `http://localhost:5173/**`.
+- *Site URL*: `https://<usuari>.github.io/opportunity` (**sense** barra final; les plantilles hi afegeixen `/#/…`).
+- *Redirect URLs*: `https://<usuari>.github.io/opportunity/**` i, per a desenvolupament, `http://localhost:5173/**`.
 
 **Authentication → Sign In / Providers → Email**
 - Enable Email provider: sí · Confirm email: **sí** · Secure email change: sí · Secure password change: sí.
@@ -85,13 +85,19 @@ projecte i amb un límit molt baix. Configureu **Authentication → Emails → S
 decideixi (SMTP institucional de la UdL, o un servei amb pla gratuït; **no** en contracteu cap de pagament sense
 aprovació). Les credencials SMTP només es posen en aquest formulari.
 
+*Opció amb Gmail (gratuïta):* creeu un compte de Gmail **dedicat** a l'aplicació (mai el compte de l'aplicació
+original, la contrasenya d'aplicació del qual s'ha de revocar), activeu-hi la verificació en dos passos i genereu una
+*contrasenya d'aplicació* (Compte de Google → Seguretat → Contrasenyes d'aplicació). A Supabase: *Host* `smtp.gmail.com`,
+*Port* `587`, *Username* l'adreça del compte, *Password* la contrasenya d'aplicació, *Sender email* la mateixa adreça.
+Gmail limita els enviaments (uns 500 diaris), suficient per a registres i restabliments de contrasenya.
+
 ## 5. Edge Function `admin-users`
 
 ```bash
 npx supabase functions deploy admin-users --project-ref <PROJECT_REF>
 ```
 ```bash
-npx supabase secrets set --project-ref <PROJECT_REF> PUBLIC_SITE_URL=https://<usuari>.github.io/opportunity-2.0/ ALLOWED_ORIGINS=https://<usuari>.github.io
+npx supabase secrets set --project-ref <PROJECT_REF> PUBLIC_SITE_URL=https://<usuari>.github.io/opportunity/ ALLOWED_ORIGINS=https://<usuari>.github.io
 ```
 `SUPABASE_URL`, `SUPABASE_ANON_KEY` i `SUPABASE_SERVICE_ROLE_KEY` les proporciona Supabase automàticament.
 
@@ -103,7 +109,7 @@ npx supabase secrets set --project-ref <PROJECT_REF> PUBLIC_SITE_URL=https://<us
 |---|---|
 | `VITE_SUPABASE_URL` | Project URL |
 | `VITE_SUPABASE_ANON_KEY` | clau anon / publishable |
-| `VITE_PUBLIC_SITE_URL` | `https://<usuari>.github.io/opportunity-2.0/` (amb barra final) |
+| `VITE_PUBLIC_SITE_URL` | `https://<usuari>.github.io/opportunity/` (amb barra final) |
 | `BASE_PATH` (opcional) | `/` només si useu un domini propi |
 
 Després: **Actions → Deploy to GitHub Pages → Run workflow** (o qualsevol push a `main`).

@@ -52,7 +52,7 @@ Correspondència amb l'original entre parèntesis. Tipus PostgreSQL.
 | submitted_at | timestamptz | (`createdAt`); base de l'ordre PRE/POST |
 | lang | text | Idioma del qüestionari |
 | first_time | bool | (`firstTime`) |
-| gender | text | `male`, `female`, `nonbinary`, `non_binary` (vegeu Q-06) |
+| gender | text | `male`, `female`, `nonbinary` (decisió Q-06) |
 | birth_country, father_birth_country, mother_birth_country, mother_tongue | text | |
 | difficulty | smallint 0..4 | |
 | ges | smallint[5] 1..7 | Alegria, rebuig, tristesa, ira, por |
