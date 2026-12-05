@@ -1,0 +1,198 @@
+{
+  "common": {
+    "loading": "Loading…", "close": "Close", "confirm": "Confirm", "delete": "Delete", "deleteWord": "DELETE", "edit": "Edit",
+    "actions": "Actions", "saved": "Changes saved", "interfaceLanguage": "Interface language", "progress": "Progress",
+    "skipToContent": "Skip to main content", "typeToConfirm": "Type {{text}} to confirm"
+  },
+  "nav": {
+    "main": "Main navigation", "footer": "Footer", "dashboard": "My dashboard", "logout": "Log out", "openMenu": "Open menu",
+    "administration": "Administration", "admin": "Admin panel", "translations": "Translations"
+  },
+  "roles": { "user": "Researcher", "supervisor": "Supervisor" },
+  "errors": {
+    "title": "Something went wrong",
+    "invalid_link": "This questionnaire link is not valid or is no longer active.",
+    "invalid_payload": "Some data are not valid. Please review the form.",
+    "rate_limited": "Too many attempts in a short time. Please wait a minute and try again.",
+    "not_found": "The requested item does not exist or you do not have access to it.",
+    "forbidden": "You do not have permission to perform this action.",
+    "scientific_key_requires_confirmation": "This text belongs to a scientific instrument and requires explicit confirmation.",
+    "network": "Connection problem. Check your internet connection and try again.",
+    "invalid_credentials": "Incorrect e-mail or password.",
+    "email_not_confirmed": "You must confirm your e-mail address before logging in.",
+    "email_taken": "This e-mail address is already registered.",
+    "weak_password": "The password is too weak.",
+    "account_disabled": "This account has been disabled. Contact a supervisor.",
+    "last_supervisor": "There must always be at least one active supervisor.",
+    "science_config_locked": "The scientific configuration cannot be changed once the activity has responses.",
+    "user_has_activities": "The user still owns activities.",
+    "unknown": "Unexpected error. Please try again."
+  },
+  "validation": {
+    "passwordMin": "At least {{min}} characters.", "passwordMax": "At most 72 characters.", "tooLong": "Text too long.",
+    "min1": "Minimum value is 1.", "max100": "Maximum value is 100.", "birthDate": "Invalid birth date."
+  },
+  "auth": {
+    "forgotPassword": "Forgot your password?", "forgotIntro": "Enter your e-mail address and we will send you a link to choose a new password.",
+    "sendResetLink": "Send link", "resetSent": "If an account exists for this address, you will receive an e-mail with a link to reset your password.",
+    "chooseNewPassword": "Choose a new password", "passwordChanged": "Your password has been changed.",
+    "resendConfirmation": "Send the confirmation e-mail again", "confirmationResent": "If the address is pending confirmation, a new e-mail has been sent.",
+    "checkSpam": "If you do not receive the e-mail within a few minutes, check your spam folder.",
+    "acceptTerms": "I accept the <link>terms and conditions</link>",
+    "legacyValidationTitle": "Old validation link",
+    "legacyValidationBody": "This validation link comes from the previous version of OPPORTUNITY and is no longer valid. Log in or register again; if you do not have access, use “Forgot your password?”.",
+    "linkInvalidTitle": "Invalid or expired link", "linkInvalidBody": "The link is not valid or has expired. Request a new one.",
+    "emailChanged": "Your e-mail address has been updated.",
+    "disabledTitle": "Account disabled", "disabledBody": "Your account has been disabled by a supervisor.",
+    "forbiddenTitle": "Restricted area", "forbiddenBody": "This section is only available to supervisors."
+  },
+  "mfa": {
+    "title": "Two-step verification", "requiredForSupervisors": "Supervisors must use two-step verification (authenticator app) to access administration functions.",
+    "optional": "Recommended: protects your account with a code from an authenticator app.",
+    "enrollIntro": "Install an authenticator app (e.g. Aegis, FreeOTP, Google Authenticator, Microsoft Authenticator) on your phone.",
+    "enrollStart": "Set up two-step verification", "scan": "Scan this QR code with your authenticator app and enter the 6-digit code it shows.",
+    "qrAlt": "QR code to configure the authenticator app", "manualEntry": "Cannot scan? Enter this key manually",
+    "code": "6-digit code", "codeHint": "Open your authenticator app to see the current code.", "verify": "Verify", "activate": "Activate",
+    "enabled": "Two-step verification activated.", "removeTitle": "Remove authenticator?", "removeBody": "You will no longer be asked for a code. Supervisors will lose access to administration until a new authenticator is configured."
+  },
+  "home": {
+    "f1Title": "Plan your intervention", "f1Body": "Register the activity, the group and the instruments (CATCH, NATGEN, GES) you want to apply.",
+    "f2Title": "Collect anonymous answers", "f2Body": "Participants answer from a QR code or link, without creating an account, in their own language.",
+    "f3Title": "Analyse the results", "f3Body": "Compare PRE and POST, export the data to Excel/CSV and download a PDF report."
+  },
+  "notFound": { "title": "Page not found", "body": "The address may be wrong or the page may have been moved." },
+  "welcome": { "title": "Welcome, {{name}}", "subtitle": "Your activities and their questionnaires.", "participants": "Participants" },
+  "activity": {
+    "status": { "upcoming": "Upcoming", "active": "In progress", "finished": "Finished" },
+    "statusLabel": "Status", "mine": "My activities", "all": "All activities",
+    "allNeedsMfa": "Verify your second factor to see the activities of all users.",
+    "none": "No activities yet", "noneHelp": "Create your first activity to obtain the questionnaire links.",
+    "created": "Activity created.", "details": "Activity data", "editTitle": "Edit activity", "legacyId": "OPPORTUNITY 1.x id",
+    "endBeforeStart": "The end date cannot be before the start date.",
+    "scienceLocked": "This activity already has responses: study objects, type, context and sessions can no longer be changed (only a supervisor can).",
+    "secondLinkInfo": "This configuration generates two links: the main questionnaire and a second link only for GES (to be answered at each session).",
+    "deleteTitle": "Delete activity?",
+    "deleteBody": "The activity “{{name}}” and its {{responses}} responses will be permanently deleted. This cannot be undone.",
+    "deleteManyTitle_one": "Delete {{count}} activity?", "deleteManyTitle_other": "Delete {{count}} activities?",
+    "deleteManyBody_one": "The selected activity and its {{responses}} responses will be permanently deleted.",
+    "deleteManyBody_other": "The {{count}} selected activities and their {{responses}} responses will be permanently deleted.",
+    "deleted_one": "Activity deleted.", "deleted_other": "{{count}} activities deleted."
+  },
+  "links": {
+    "main": "Main questionnaire", "ges": "Second link (GES)", "active": "Active", "revoked": "Disabled",
+    "oneLinkHelp": "Share this link or QR code with the participants. It contains no personal data.",
+    "twoLinksHelp": "Use the main link for CATCH/NATGEN and the GES link at each session. The links contain no personal data.",
+    "copy": "Copy link", "copied": "Link copied.", "copyFailed": "The link could not be copied.", "open": "Open", "enlarge": "Enlarge",
+    "print": "Print", "qrAlt": "QR code of {{title}}", "created": "Created {{date}}", "none": "No links.",
+    "revoke": "Disable", "reactivate": "Enable", "revokeTitle": "Disable link?",
+    "revokeBody": "Participants will no longer be able to answer with this link or QR code until it is enabled again.",
+    "regenerate": "New link", "regenerateTitle": "Generate a new link?",
+    "regenerateBody": "The current link and its QR codes (printed or shared) will stop working and a new one will be created.",
+    "regenerated": "New link generated."
+  },
+  "responses": {
+    "code": "Code", "status": "Status", "submitted": "Submitted", "pairing": "PRE/POST pairing", "filter": "Filter",
+    "filterAll": "All", "filterValid": "Valid", "filterDiscarded": "Discarded", "filterUnpaired": "Without pair",
+    "rulesNote": "PRE/POST and session labels follow the rules of the original application (pending scientific validation).",
+    "editTitle": "Edit response", "editWarning": "Changes to scientific data are recorded in the audit log with the previous and new values.",
+    "deleteOneTitle": "Delete response?", "deleteOneBody": "The response of {{code}} sent on {{date}} will be permanently deleted.",
+    "deleteManyTitle_one": "Delete {{count}} response?", "deleteManyTitle_other": "Delete {{count}} responses?",
+    "deleteManyBody_one": "The selected response will be permanently deleted.", "deleteManyBody_other": "The {{count}} selected responses will be permanently deleted.",
+    "deleteAllBody": "All {{count}} responses of this activity will be permanently deleted. This cannot be undone.",
+    "deleteSelected": "Delete selected", "deleted_one": "Response deleted.", "deleted_other": "{{count}} responses deleted."
+  },
+  "export": {
+    "count_one": "{{count}} activity selected.", "count_other": "{{count}} activities selected.",
+    "format": "Format", "layout": "Columns", "legacy": "Original (OPPORTUNITY 1.x)",
+    "legacyHelp": "Same columns as the original application (some submission/difficulty columns are shared by GES, CATCH and NATGEN).",
+    "unambiguous": "Unambiguous", "unambiguousHelp": "Same data, but every column has a unique name (Pre_C_…, Pre_N_…).",
+    "privacy": "The file contains pseudonymised research data. Store it securely and do not share it outside the research team.",
+    "done": "Export generated."
+  },
+  "results": {
+    "pendingTitle": "Pending scientific validation",
+    "pendingValidation": "Calculations reproduce the original application. Some rules are pending validation by the research team (see SCIENTIFIC_VALIDATION).",
+    "grouping": "Participant identification",
+    "groupingOptions": { "participant": "Code + full birth date (recommended)", "legacyResults": "Original algorithm (OPPORTUNITY 1.x)" },
+    "groupingHelp": {
+      "participant": "Each participant is identified by code and full birth date.",
+      "legacy-results": "Reproduces the original grouping, which can merge different participants (discrepancy D-02).",
+      "legacy-details": "Reproduces the grouping of the original details screen."
+    },
+    "participants_one": "{{count}} participant", "participants_other": "{{count}} participants",
+    "postOnly": "POST only", "about": "About this instrument", "generated": "Generated",
+    "empty": "No results yet", "emptyHelp": "Results appear when participants answer the questionnaires."
+  },
+  "questionnaire": {
+    "stepOf": "Step {{current}} of {{total}}", "progress": "Questionnaire progress",
+    "answerAll": "Please answer all the questions marked in red.",
+    "invalidLinkTitle": "Questionnaire not available", "invalidLinkBody": "This link is not valid or is no longer active. Ask the person in charge of the activity for a new link.",
+    "retrySafe": "Your answers have not been lost: you can press the button again safely.",
+    "privacyNote": "Your answers are pseudonymous: only your code and birth date are used to link your questionnaires."
+  },
+  "profile": {
+    "role": "Role", "newEmail": "New e-mail address", "changeEmail": "Change e-mail",
+    "emailChangeHelp": "You will receive a confirmation link at the new address.",
+    "emailChangeSent": "Check your inbox to confirm the new e-mail address.", "passwordTitle": "Change password"
+  },
+  "docs": {
+    "intro": "Instruments used by OPPORTUNITY and how to run a study.", "howTo": "How to run a study",
+    "step1": "Create an activity with its dates, group and instruments.",
+    "step2": "Share the questionnaire link or QR code with the participants before the intervention (PRE).",
+    "step3": "Carry out the intervention (sessions, festival or championship).",
+    "step4": "Ask the participants to answer again after the intervention (POST) with the same code and birth date.",
+    "step5": "Review the responses, the PRE/POST pairing and the results; export the data if needed.",
+    "bundleVersion": "Questionnaire version: {{version}}"
+  },
+  "translations": {
+    "intro": "Edit the texts of each language. The original texts are kept and can be restored at any time.",
+    "editTab": "Texts", "historyTab": "History", "key": "Key", "scientific": "Scientific", "edited": "Edited", "missing": "Missing",
+    "restore": "Restore original", "restored": "(original restored)",
+    "filterAll": "All texts", "filterMissing": "Missing", "filterEdited": "Edited", "filterScientific": "Scientific instruments",
+    "scientificHelp": "Item or response option of a validated instrument.",
+    "scientificWarning": "Texts marked as scientific belong to validated instruments: changing them can invalidate the comparability of the data. Only change them with the approval of the research team.",
+    "scientificTitle": "Change a scientific text?",
+    "scientificBody": "“{{key}}” is part of a validated instrument. Confirm that the change has been approved by the research team. It will be recorded in the history.",
+    "confirmScientific": "I confirm"
+  },
+  "admin": {
+    "intro": "Users, activities, audit log and settings.", "dashboard": "Overview", "users": "Users", "audit": "Audit log", "settings": "Settings",
+    "pendingUsers": "Pending validation", "byInstrument": "Responses by instrument", "byCountry": "Activities by country", "recent": "Latest activities",
+    "editUser": "Edit user", "roleHint": "Supervisors can see and manage all data. Promotions are recorded in the audit log.",
+    "validated": "Validated", "pending": "Pending", "disabled": "Disabled", "createdAt": "Registered",
+    "confirmEmail": "Mark e-mail as confirmed", "resendConfirmation": "Resend confirmation e-mail", "sendReset": "Send password reset e-mail",
+    "deactivate": "Disable account", "reactivate": "Enable account", "deactivateTitle": "Disable account?",
+    "deactivateBody": "{{email}} will not be able to log in until the account is enabled again. Data are kept.",
+    "deleteTitle": "Delete user?", "deleteBody": "The account {{email}} will be permanently deleted.",
+    "deleteHasActivities_one": "This user owns {{count}} activity.", "deleteHasActivities_other": "This user owns {{count}} activities.",
+    "deleteActivitiesToo": "Also delete their activities and responses (otherwise, reassign them first).",
+    "userHasActivities": "The user owns activities: reassign them or confirm their deletion.",
+    "changeOwner": "Change owner",
+    "actionDone": {
+      "confirm_email": "E-mail marked as confirmed.", "resend_confirmation": "Confirmation e-mail sent.", "send_password_reset": "Password reset e-mail sent.",
+      "deactivate": "Account disabled.", "reactivate": "Account enabled.", "delete": "User deleted."
+    }
+  },
+  "audit": {
+    "intro": "Record of operations on activities, responses, users, links, translations and settings.",
+    "when": "Date", "action": "Action", "entity": "Entity", "actor": "Actor", "details": "Details", "before": "Before", "after": "After", "allEntities": "All entities"
+  },
+  "settings": {
+    "security": "Security", "requireMfa": "Require two-step verification for supervisors",
+    "legacyLinks": "Accept links and QR codes of OPPORTUNITY 1.x (…/q/<old id>)",
+    "rateLink": "Max. submissions per minute and link", "rateIp": "Max. submissions per minute and device (IP)",
+    "retention": "Data retention", "retentionHelp": "Defined by the data protection officer. Nothing is deleted automatically.",
+    "responseRetention": "Keep activities (months after the end date)", "auditRetention": "Keep audit log (months)", "emptyNoLimit": "Empty = no limit",
+    "purgeTitle": "Delete expired data", "purgeHelp": "Applies the retention periods above. Calculate first how many records are affected.",
+    "purgeDry": "Calculate", "purgeRun": "Delete expired data",
+    "purgePreview": "Would delete {{activities}} activities, {{responses}} responses and {{audit_logs}} audit entries.",
+    "purgeConfirm": "{{activities}} activities, {{responses}} responses and {{audit_logs}} audit entries will be permanently deleted.",
+    "purgeDone": "Deleted: {{activities}} activities, {{responses}} responses, {{audit_logs}} audit entries."
+  },
+  "table": {
+    "search": "Search…", "empty": "No results.", "selectPage": "Select all on this page", "selectRow": "Select row",
+    "selected_one": "{{count}} selected", "selected_other": "{{count}} selected",
+    "selectAllFiltered": "Select all {{count}}", "clearSelection": "Clear selection",
+    "showing": "{{from}}–{{to}} of {{total}}", "perPage": "Per page", "previous": "Previous page", "next": "Next page"
+  }
+}

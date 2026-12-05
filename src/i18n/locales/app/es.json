@@ -1,0 +1,198 @@
+{
+  "common": {
+    "loading": "Cargando…", "close": "Cerrar", "confirm": "Confirmar", "delete": "Eliminar", "deleteWord": "ELIMINAR", "edit": "Editar",
+    "actions": "Acciones", "saved": "Cambios guardados", "interfaceLanguage": "Idioma de la interfaz", "progress": "Progreso",
+    "skipToContent": "Saltar al contenido principal", "typeToConfirm": "Escribe {{text}} para confirmar"
+  },
+  "nav": {
+    "main": "Navegación principal", "footer": "Pie de página", "dashboard": "Mi panel", "logout": "Cerrar sesión", "openMenu": "Abrir menú",
+    "administration": "Administración", "admin": "Panel de administración", "translations": "Traducciones"
+  },
+  "roles": { "user": "Investigador/a", "supervisor": "Supervisor/a" },
+  "errors": {
+    "title": "Algo no ha ido bien",
+    "invalid_link": "Este enlace del cuestionario no es válido o ya no está activo.",
+    "invalid_payload": "Hay datos que no son válidos. Revisa el formulario.",
+    "rate_limited": "Demasiados intentos en poco tiempo. Espera un minuto y vuelve a intentarlo.",
+    "not_found": "El elemento no existe o no tienes acceso.",
+    "forbidden": "No tienes permiso para realizar esta acción.",
+    "scientific_key_requires_confirmation": "Este texto forma parte de un instrumento científico y requiere confirmación explícita.",
+    "network": "Problema de conexión. Comprueba tu conexión a internet y vuelve a intentarlo.",
+    "invalid_credentials": "Correo electrónico o contraseña incorrectos.",
+    "email_not_confirmed": "Debes confirmar tu dirección de correo antes de iniciar sesión.",
+    "email_taken": "Esta dirección de correo ya está registrada.",
+    "weak_password": "La contraseña es demasiado débil.",
+    "account_disabled": "Esta cuenta ha sido desactivada. Contacta con un supervisor.",
+    "last_supervisor": "Siempre debe haber al menos un supervisor activo.",
+    "science_config_locked": "La configuración científica no se puede cambiar cuando la actividad ya tiene respuestas.",
+    "user_has_activities": "El usuario todavía tiene actividades.",
+    "unknown": "Error inesperado. Vuelve a intentarlo."
+  },
+  "validation": {
+    "passwordMin": "Como mínimo {{min}} caracteres.", "passwordMax": "Como máximo 72 caracteres.", "tooLong": "Texto demasiado largo.",
+    "min1": "El valor mínimo es 1.", "max100": "El valor máximo es 100.", "birthDate": "Fecha de nacimiento no válida."
+  },
+  "auth": {
+    "forgotPassword": "¿Has olvidado la contraseña?", "forgotIntro": "Escribe tu dirección de correo y te enviaremos un enlace para elegir una contraseña nueva.",
+    "sendResetLink": "Enviar enlace", "resetSent": "Si existe una cuenta con esta dirección, recibirás un correo con un enlace para restablecer la contraseña.",
+    "chooseNewPassword": "Elige una contraseña nueva", "passwordChanged": "Se ha cambiado la contraseña.",
+    "resendConfirmation": "Volver a enviar el correo de confirmación", "confirmationResent": "Si la dirección está pendiente de confirmación, se ha enviado un correo nuevo.",
+    "checkSpam": "Si no recibes el correo en unos minutos, revisa la carpeta de correo no deseado.",
+    "acceptTerms": "Acepto los <link>términos y condiciones</link>",
+    "legacyValidationTitle": "Enlace de validación antiguo",
+    "legacyValidationBody": "Este enlace de validación procede de la versión anterior de OPPORTUNITY y ya no es válido. Inicia sesión o regístrate de nuevo; si no tienes acceso, usa «¿Has olvidado la contraseña?».",
+    "linkInvalidTitle": "Enlace no válido o caducado", "linkInvalidBody": "El enlace no es válido o ha caducado. Solicita uno nuevo.",
+    "emailChanged": "Se ha actualizado la dirección de correo.",
+    "disabledTitle": "Cuenta desactivada", "disabledBody": "Un supervisor ha desactivado tu cuenta.",
+    "forbiddenTitle": "Área restringida", "forbiddenBody": "Esta sección solo está disponible para supervisores."
+  },
+  "mfa": {
+    "title": "Verificación en dos pasos", "requiredForSupervisors": "Los supervisores deben usar la verificación en dos pasos (aplicación de autenticación) para acceder a las funciones de administración.",
+    "optional": "Recomendado: protege la cuenta con un código de una aplicación de autenticación.",
+    "enrollIntro": "Instala una aplicación de autenticación (p. ej. Aegis, FreeOTP, Google Authenticator, Microsoft Authenticator) en el móvil.",
+    "enrollStart": "Configurar la verificación en dos pasos", "scan": "Escanea este código QR con la aplicación de autenticación y escribe el código de 6 cifras que muestra.",
+    "qrAlt": "Código QR para configurar la aplicación de autenticación", "manualEntry": "¿No puedes escanearlo? Introduce esta clave manualmente",
+    "code": "Código de 6 cifras", "codeHint": "Abre la aplicación de autenticación para ver el código actual.", "verify": "Verificar", "activate": "Activar",
+    "enabled": "Se ha activado la verificación en dos pasos.", "removeTitle": "¿Eliminar el autenticador?", "removeBody": "Ya no se te pedirá ningún código. Los supervisores perderán el acceso a la administración hasta que configuren un autenticador nuevo."
+  },
+  "home": {
+    "f1Title": "Planifica la intervención", "f1Body": "Registra la actividad, el grupo y los instrumentos (CATCH, NATGEN, GES) que quieres aplicar.",
+    "f2Title": "Recoge respuestas anónimas", "f2Body": "Los participantes responden desde un código QR o un enlace, sin crear ninguna cuenta, en su idioma.",
+    "f3Title": "Analiza los resultados", "f3Body": "Compara PRE y POST, exporta los datos a Excel/CSV y descarga un informe en PDF."
+  },
+  "notFound": { "title": "Página no encontrada", "body": "Puede que la dirección sea incorrecta o que la página se haya movido." },
+  "welcome": { "title": "Bienvenido/a, {{name}}", "subtitle": "Tus actividades y sus cuestionarios.", "participants": "Participantes" },
+  "activity": {
+    "status": { "upcoming": "Pendiente de iniciar", "active": "En curso", "finished": "Finalizada" },
+    "statusLabel": "Estado", "mine": "Mis actividades", "all": "Todas las actividades",
+    "allNeedsMfa": "Verifica el segundo factor para ver las actividades de todos los usuarios.",
+    "none": "Todavía no hay actividades", "noneHelp": "Crea la primera actividad para obtener los enlaces de los cuestionarios.",
+    "created": "Se ha creado la actividad.", "details": "Datos de la actividad", "editTitle": "Editar actividad", "legacyId": "Identificador de OPPORTUNITY 1.x",
+    "endBeforeStart": "La fecha de finalización no puede ser anterior a la de inicio.",
+    "scienceLocked": "Esta actividad ya tiene respuestas: los objetos de estudio, el tipo, el contexto y las sesiones ya no se pueden cambiar (solo puede hacerlo un supervisor).",
+    "secondLinkInfo": "Esta configuración genera dos enlaces: el cuestionario principal y un segundo enlace solo para el GES (a responder en cada sesión).",
+    "deleteTitle": "¿Eliminar la actividad?",
+    "deleteBody": "La actividad «{{name}}» y sus {{responses}} respuestas se eliminarán definitivamente. No se puede deshacer.",
+    "deleteManyTitle_one": "¿Eliminar {{count}} actividad?", "deleteManyTitle_other": "¿Eliminar {{count}} actividades?",
+    "deleteManyBody_one": "La actividad seleccionada y sus {{responses}} respuestas se eliminarán definitivamente.",
+    "deleteManyBody_other": "Las {{count}} actividades seleccionadas y sus {{responses}} respuestas se eliminarán definitivamente.",
+    "deleted_one": "Se ha eliminado la actividad.", "deleted_other": "Se han eliminado {{count}} actividades."
+  },
+  "links": {
+    "main": "Cuestionario principal", "ges": "Segundo enlace (GES)", "active": "Activo", "revoked": "Desactivado",
+    "oneLinkHelp": "Comparte este enlace o código QR con los participantes. No contiene datos personales.",
+    "twoLinksHelp": "Usa el enlace principal para el CATCH/NATGEN y el enlace GES en cada sesión. Los enlaces no contienen datos personales.",
+    "copy": "Copiar enlace", "copied": "Se ha copiado el enlace.", "copyFailed": "No se ha podido copiar el enlace.", "open": "Abrir", "enlarge": "Ampliar",
+    "print": "Imprimir", "qrAlt": "Código QR de {{title}}", "created": "Creado el {{date}}", "none": "No hay enlaces.",
+    "revoke": "Desactivar", "reactivate": "Activar", "revokeTitle": "¿Desactivar el enlace?",
+    "revokeBody": "Los participantes no podrán responder con este enlace o código QR hasta que se vuelva a activar.",
+    "regenerate": "Enlace nuevo", "regenerateTitle": "¿Generar un enlace nuevo?",
+    "regenerateBody": "El enlace actual y sus códigos QR (impresos o compartidos) dejarán de funcionar y se creará uno nuevo.",
+    "regenerated": "Se ha generado un enlace nuevo."
+  },
+  "responses": {
+    "code": "Código", "status": "Estado", "submitted": "Enviada", "pairing": "Emparejamiento PRE/POST", "filter": "Filtro",
+    "filterAll": "Todas", "filterValid": "Válidas", "filterDiscarded": "Descartadas", "filterUnpaired": "Sin pareja",
+    "rulesNote": "Las etiquetas PRE/POST y de sesión siguen las reglas de la aplicación original (pendientes de validación científica).",
+    "editTitle": "Editar respuesta", "editWarning": "Los cambios en datos científicos quedan registrados en la auditoría con los valores anteriores y nuevos.",
+    "deleteOneTitle": "¿Eliminar la respuesta?", "deleteOneBody": "La respuesta de {{code}} enviada el {{date}} se eliminará definitivamente.",
+    "deleteManyTitle_one": "¿Eliminar {{count}} respuesta?", "deleteManyTitle_other": "¿Eliminar {{count}} respuestas?",
+    "deleteManyBody_one": "La respuesta seleccionada se eliminará definitivamente.", "deleteManyBody_other": "Las {{count}} respuestas seleccionadas se eliminarán definitivamente.",
+    "deleteAllBody": "Se eliminarán definitivamente las {{count}} respuestas de esta actividad. No se puede deshacer.",
+    "deleteSelected": "Eliminar seleccionadas", "deleted_one": "Se ha eliminado la respuesta.", "deleted_other": "Se han eliminado {{count}} respuestas."
+  },
+  "export": {
+    "count_one": "{{count}} actividad seleccionada.", "count_other": "{{count}} actividades seleccionadas.",
+    "format": "Formato", "layout": "Columnas", "legacy": "Original (OPPORTUNITY 1.x)",
+    "legacyHelp": "Las mismas columnas que la aplicación original (algunas columnas de envío/dificultad son compartidas por GES, CATCH y NATGEN).",
+    "unambiguous": "Sin ambigüedades", "unambiguousHelp": "Los mismos datos, pero cada columna tiene un nombre único (Pre_C_…, Pre_N_…).",
+    "privacy": "El archivo contiene datos de investigación seudonimizados. Guárdalo de forma segura y no lo compartas fuera del equipo de investigación.",
+    "done": "Se ha generado la exportación."
+  },
+  "results": {
+    "pendingTitle": "Pendiente de validación científica",
+    "pendingValidation": "Los cálculos reproducen la aplicación original. Algunas reglas están pendientes de validación por el equipo de investigación (véase SCIENTIFIC_VALIDATION).",
+    "grouping": "Identificación de los participantes",
+    "groupingOptions": { "participant": "Código + fecha de nacimiento completa (recomendado)", "legacyResults": "Algoritmo original (OPPORTUNITY 1.x)" },
+    "groupingHelp": {
+      "participant": "Cada participante se identifica por el código y la fecha de nacimiento completa.",
+      "legacy-results": "Reproduce la agrupación original, que puede mezclar participantes distintos (discrepancia D-02).",
+      "legacy-details": "Reproduce la agrupación de la pantalla de detalles original."
+    },
+    "participants_one": "{{count}} participante", "participants_other": "{{count}} participantes",
+    "postOnly": "solo POST", "about": "Sobre este instrumento", "generated": "Generado",
+    "empty": "Todavía no hay resultados", "emptyHelp": "Los resultados aparecen cuando los participantes responden los cuestionarios."
+  },
+  "questionnaire": {
+    "stepOf": "Paso {{current}} de {{total}}", "progress": "Progreso del cuestionario",
+    "answerAll": "Responde todas las preguntas marcadas en rojo.",
+    "invalidLinkTitle": "Cuestionario no disponible", "invalidLinkBody": "Este enlace no es válido o ya no está activo. Pide un enlace nuevo a la persona responsable de la actividad.",
+    "retrySafe": "Tus respuestas no se han perdido: puedes volver a pulsar el botón con seguridad.",
+    "privacyNote": "Tus respuestas son seudónimas: solo se usan el código y la fecha de nacimiento para enlazar tus cuestionarios."
+  },
+  "profile": {
+    "role": "Rol", "newEmail": "Nueva dirección de correo", "changeEmail": "Cambiar el correo",
+    "emailChangeHelp": "Recibirás un enlace de confirmación en la nueva dirección.",
+    "emailChangeSent": "Revisa tu bandeja de entrada para confirmar la nueva dirección de correo.", "passwordTitle": "Cambiar la contraseña"
+  },
+  "docs": {
+    "intro": "Instrumentos utilizados por OPPORTUNITY y cómo realizar un estudio.", "howTo": "Cómo realizar un estudio",
+    "step1": "Crea una actividad con las fechas, el grupo y los instrumentos.",
+    "step2": "Comparte el enlace o el código QR del cuestionario con los participantes antes de la intervención (PRE).",
+    "step3": "Realiza la intervención (sesiones, festival o campeonato).",
+    "step4": "Pide a los participantes que vuelvan a responder después de la intervención (POST) con el mismo código y fecha de nacimiento.",
+    "step5": "Revisa las respuestas, el emparejamiento PRE/POST y los resultados; exporta los datos si es necesario.",
+    "bundleVersion": "Versión de los cuestionarios: {{version}}"
+  },
+  "translations": {
+    "intro": "Edita los textos de cada idioma. Los textos originales se conservan y se pueden restaurar en cualquier momento.",
+    "editTab": "Textos", "historyTab": "Historial", "key": "Clave", "scientific": "Científico", "edited": "Editado", "missing": "Falta",
+    "restore": "Restaurar original", "restored": "(original restaurado)",
+    "filterAll": "Todos los textos", "filterMissing": "Pendientes", "filterEdited": "Editados", "filterScientific": "Instrumentos científicos",
+    "scientificHelp": "Ítem u opción de respuesta de un instrumento validado.",
+    "scientificWarning": "Los textos marcados como científicos pertenecen a instrumentos validados: modificarlos puede invalidar la comparabilidad de los datos. Cámbialos solo con la aprobación del equipo de investigación.",
+    "scientificTitle": "¿Cambiar un texto científico?",
+    "scientificBody": "«{{key}}» forma parte de un instrumento validado. Confirma que el equipo de investigación ha aprobado el cambio. Quedará registrado en el historial.",
+    "confirmScientific": "Lo confirmo"
+  },
+  "admin": {
+    "intro": "Usuarios, actividades, registro de auditoría y configuración.", "dashboard": "Resumen", "users": "Usuarios", "audit": "Auditoría", "settings": "Configuración",
+    "pendingUsers": "Pendientes de validar", "byInstrument": "Respuestas por instrumento", "byCountry": "Actividades por país", "recent": "Últimas actividades",
+    "editUser": "Editar usuario", "roleHint": "Los supervisores pueden ver y gestionar todos los datos. Las promociones quedan registradas en la auditoría.",
+    "validated": "Validado", "pending": "Pendiente", "disabled": "Desactivado", "createdAt": "Registro",
+    "confirmEmail": "Marcar el correo como confirmado", "resendConfirmation": "Reenviar el correo de confirmación", "sendReset": "Enviar correo para restablecer la contraseña",
+    "deactivate": "Desactivar la cuenta", "reactivate": "Activar la cuenta", "deactivateTitle": "¿Desactivar la cuenta?",
+    "deactivateBody": "{{email}} no podrá iniciar sesión hasta que se vuelva a activar la cuenta. Los datos se conservan.",
+    "deleteTitle": "¿Eliminar el usuario?", "deleteBody": "La cuenta {{email}} se eliminará definitivamente.",
+    "deleteHasActivities_one": "Este usuario tiene {{count}} actividad.", "deleteHasActivities_other": "Este usuario tiene {{count}} actividades.",
+    "deleteActivitiesToo": "Eliminar también sus actividades y respuestas (si no, reasígnalas antes).",
+    "userHasActivities": "El usuario tiene actividades: reasígnalas o confirma su eliminación.",
+    "changeOwner": "Cambiar propietario",
+    "actionDone": {
+      "confirm_email": "Correo marcado como confirmado.", "resend_confirmation": "Se ha enviado el correo de confirmación.", "send_password_reset": "Se ha enviado el correo para restablecer la contraseña.",
+      "deactivate": "Se ha desactivado la cuenta.", "reactivate": "Se ha activado la cuenta.", "delete": "Se ha eliminado el usuario."
+    }
+  },
+  "audit": {
+    "intro": "Registro de operaciones sobre actividades, respuestas, usuarios, enlaces, traducciones y configuración.",
+    "when": "Fecha", "action": "Acción", "entity": "Entidad", "actor": "Autor", "details": "Detalles", "before": "Antes", "after": "Después", "allEntities": "Todas las entidades"
+  },
+  "settings": {
+    "security": "Seguridad", "requireMfa": "Exigir la verificación en dos pasos a los supervisores",
+    "legacyLinks": "Aceptar los enlaces y códigos QR de OPPORTUNITY 1.x (…/q/<identificador antiguo>)",
+    "rateLink": "Máx. de envíos por minuto y enlace", "rateIp": "Máx. de envíos por minuto y dispositivo (IP)",
+    "retention": "Conservación de datos", "retentionHelp": "La define el delegado de protección de datos. No se elimina nada automáticamente.",
+    "responseRetention": "Conservar las actividades (meses después de la fecha de finalización)", "auditRetention": "Conservar la auditoría (meses)", "emptyNoLimit": "Vacío = sin límite",
+    "purgeTitle": "Eliminar datos caducados", "purgeHelp": "Aplica los plazos de conservación anteriores. Calcula primero cuántos registros se verán afectados.",
+    "purgeDry": "Calcular", "purgeRun": "Eliminar datos caducados",
+    "purgePreview": "Se eliminarían {{activities}} actividades, {{responses}} respuestas y {{audit_logs}} entradas de auditoría.",
+    "purgeConfirm": "Se eliminarán definitivamente {{activities}} actividades, {{responses}} respuestas y {{audit_logs}} entradas de auditoría.",
+    "purgeDone": "Eliminado: {{activities}} actividades, {{responses}} respuestas, {{audit_logs}} entradas de auditoría."
+  },
+  "table": {
+    "search": "Buscar…", "empty": "No hay resultados.", "selectPage": "Seleccionar todo en esta página", "selectRow": "Seleccionar fila",
+    "selected_one": "{{count}} seleccionado", "selected_other": "{{count}} seleccionados",
+    "selectAllFiltered": "Seleccionar todos ({{count}})", "clearSelection": "Borrar selección",
+    "showing": "{{from}}–{{to}} de {{total}}", "perPage": "Por página", "previous": "Página anterior", "next": "Página siguiente"
+  }
+}
