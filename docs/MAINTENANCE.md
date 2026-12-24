@@ -55,3 +55,10 @@ entrada a DECISIONS.md i estat a FEATURE_PARITY.md.
 ## 8. Pla Free: pausa per inactivitat
 Els projectes Free es pausen després d'un període sense activitat. Si passa, reactiveu-lo des del panell
 (*Restore project*); les dades es conserven. Per evitar-ho de manera definitiva cal el pla Pro (consulteu-ho).
+
+El flux de treball **Supabase keep-alive** (`.github/workflows/supabase-keepalive.yml`) fa cada 3 dies una consulta
+mínima de només lectura amb la clau pública (la llista de versions dels qüestionaris) perquè el projecte no es consideri
+inactiu. No fa servir cap secret ni modifica dades; es pot executar a mà des d'*Actions → Supabase keep-alive → Run
+workflow*. Supabase no garanteix que aquesta consulta compti com a activitat suficient: si mai arriba un avís de pausa,
+reactiveu el projecte igualment. GitHub desactiva els fluxos programats d'un repositori sense cap canvi durant 60 dies;
+en aquest cas envia un correu i es tornen a activar des de la pestanya *Actions*.
