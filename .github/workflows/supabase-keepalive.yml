@@ -1,13 +1,13 @@
 name: Supabase keep-alive
 
-# The Supabase Free plan pauses projects after 7 days without activity. Every 3 days this workflow makes one
+# The Supabase Free plan pauses projects after 7 days without activity. Every day this workflow makes one
 # minimal read-only query (the public list of questionnaire versions) with the public anon/publishable key,
 # which is the same request the web app makes. No secret is used and no data is changed.
 # It can also be run by hand: Actions → Supabase keep-alive → Run workflow.
 
 on:
   schedule:
-    - cron: '23 5 */3 * *'
+    - cron: '23 5 * * *'
   workflow_dispatch:
 
 permissions:
